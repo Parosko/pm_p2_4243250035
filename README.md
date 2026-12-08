@@ -12,10 +12,12 @@
 ## B. Tangkapan Layar Aplikasi
 
 ### 1. Skenario Pesanan Valid (`P01x2, P03x1`)
-(screenshots/pesanan_valid.png)
+
+![Pesanan Valid](screenshots/pesanan_valid.png)
 
 ### 2. Skenario Pesanan Mengandung Kode Salah (`P01x2, P99x1, P03xabc`)
-(screenshots/pesanan_kode_salah.png)
+
+![Pesanan Kode Salah](screenshots/pesanan_kode_salah.png)
 
 ---
 
@@ -29,6 +31,4 @@ Fitur *null safety* mencegah program *crash* akibat nilai `null`. Pada baris 36,
 
 ## D. Pernyataan Penggunaan AI
 
-Dalam pengerjaan tugas ini, saya menggunakan bantuan asisten AI untuk membantu memperbaiki logika kasir di `bin/kasir.dart` serta merapikan dokumentasi di `README.md`. Seluruh alur program, penggunaan `Map`, `List`, `Set`, `Record`, `map`, `fold`, dan *null safety* telah saya periksa dan pahami.
-
----
+Dalam pengerjaan tugas ini, saya menggunakan bantuan asisten AI untuk membantu memperbaiki logika kasir di `bin/kasir.dart` serta merapikan dokumentasi di `README.md`. Seluruh alur program, penggunaan `Map`, `List`, `Set`, `Record`, `map`, `fold`, dan *null safety* telah saya

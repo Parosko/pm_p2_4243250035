@@ -5,7 +5,7 @@
 - **Nama:** Farizky Aulia Lubis
 - **NIM:** 4243250035
 - **Program Studi:** Ilmu Komputer
-- **Mata Kuliah:** Pemrograman Mobile (3KOM40215)
+- **Mata Kuliah:** Pemrograman Mobile
 
 ---
 
